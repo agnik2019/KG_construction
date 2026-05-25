@@ -1,0 +1,11 @@
+pandas
+numpy
+requests
+tqdm
+networkx
+transformers
+torch
+sentence-transformers
+scikit-learn
+pillow
+pykeen

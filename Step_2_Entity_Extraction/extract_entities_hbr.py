@@ -10,7 +10,9 @@ import os
 
 # Configure LLaMA 3 Model
 model_id = "meta-llama/Meta-Llama-3-8B-Instruct"  # Replace with your model ID
-auth_token = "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"  # Replace with your Hugging Face token
+auth_token = os.getenv("HF_TOKEN")
+if not auth_token:
+    raise EnvironmentError("HF_TOKEN environment variable is required. Set it before running: export HF_TOKEN=\"<your-hf-token>\"")
 # Set CUDA device
 torch.cuda.set_device(2)
 device = torch.device("cuda:2" if torch.cuda.is_available() else "cpu")

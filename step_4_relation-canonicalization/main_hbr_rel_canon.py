@@ -76,7 +76,9 @@ def _now():
     return datetime.utcnow().isoformat() + "Z"
 
 logger = logging.getLogger(__name__)
-HF_TOKEN = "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"  # set via: export HF_TOKEN=...
+HF_TOKEN = os.getenv("HF_TOKEN")
+if HF_TOKEN is None:
+    raise EnvironmentError("HF_TOKEN environment variable is required. Set it before running: export HF_TOKEN=\"<your-hf-token>\"")
 CUDA_DEVICE_INDEX = int(os.getenv("CUDA_DEVICE_INDEX", "0"))
 DEVICE = torch.device(f"cuda:{CUDA_DEVICE_INDEX}" if torch.cuda.is_available() else "cpu")
 torch.cuda.set_device(CUDA_DEVICE_INDEX)
