@@ -1,0 +1,49 @@
+Output directory: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs
+TheoryKG cleaned triples:  2,916
+PracticeKG cleaned triples: 18,197
+Entity alignments Practice→Theory: 0
+Entity alignments Theory→Practice: 0
+Relation alignments Practice→Theory: 36
+Relation alignments Theory→Practice: 36
+Stage-0 MarkKG triples after Align+Merge: 21,113
+
+Bidirectional open-universe completion summary
+      direction   K  queries  covered_queries  coverage  hits@10      mrr  mean_rank  avg_candidates
+Practice→Theory  50    18110             3576  0.197460 0.550895 0.351676  14.391219       49.919934
+Practice→Theory 100    18110             4999  0.276035 0.394079 0.255516  31.627526       99.383490
+Practice→Theory all    18110            18110  1.000000 0.108780 0.072639 449.110547     1031.893926
+Theory→Practice  50     2916              743  0.254801 0.446837 0.250118  17.139973       49.944444
+Theory→Practice 100     2916             1053  0.361111 0.315290 0.180644  33.779677       99.477023
+Theory→Practice all     2916             2916  1.000000 0.113855 0.067335 379.447531     1120.316529
+
+Strict top-K retrieval-only diagnostic
+      direction   K  queries  covered_queries  retrieval_only_coverage
+Practice→Theory  50    18110               93                 0.005135
+Practice→Theory 100    18110              104                 0.005743
+Theory→Practice  50     2916               16                 0.005487
+Theory→Practice 100     2916               20                 0.006859
+No external LLM plausibility file found at /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/llm_plausibility_labels.csv
+Saved candidates for LLM filtering to: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/candidate_edges_for_llm_filter.csv
+Using score-thresholded candidates as an executable fallback.
+No external LLM plausibility file found at /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/llm_plausibility_labels.csv
+Saved candidates for LLM filtering to: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/candidate_edges_for_llm_filter_stage2.csv
+Using score-thresholded candidates as an executable fallback.
+
+AMEF pipeline complete.
+Saved outputs:
+  A_clean: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/theorykg_cleaned.csv
+  H_clean: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/practicekg_cleaned.csv
+  entity_align_H_to_A: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/align_entities_practice_to_theory.csv
+  entity_align_A_to_H: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/align_entities_theory_to_practice.csv
+  rel_align_H_to_A: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/align_relations_practice_to_theory.csv
+  rel_align_A_to_H: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/align_relations_theory_to_practice.csv
+  merged_stage0: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/markkg_stage0_align_merge.csv
+  added_stage1: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/markkg_added_edges_stage1.csv
+  merged_stage1: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/markkg_stage1_after_expand.csv
+  added_stage2: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/markkg_added_edges_stage2.csv
+  merged_stage2: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/markkg_stage2_after_expand.csv
+  candidate_edges_for_llm_filter: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/candidate_edges_for_llm_filter.csv
+  bidirectional_summary: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/bidirectional_completion_summary.csv
+  bidirectional_rows: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/bidirectional_completion_rows.csv
+  retrieval_only_coverage: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/strict_topk_retrieval_only_coverage.csv
+  metrics_json: /home/asaha8/Adobe_phase_2/Summer_25/Full_pipeline/Graph_completion_EA/amef_open_universe_outputs/amef_metrics.json

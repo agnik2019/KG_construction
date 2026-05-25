@@ -1,5 +1,7 @@
+
 import json
 import re
+import pandas as pd
 import csv
 from tqdm import tqdm
 import textwrap
@@ -55,8 +57,8 @@ def get_llama3_res(query):
     res = outputs[0]["generated_text"][len(prompt):]
     return res.strip()
 
-# Load JSON file
-json_filename = "top_marketing_journals_papers_400.json"
+
+json_filename = "/home/asaha8/Adobe_phase_2/Summer_25/Ontology_Guided_prompting/top_marketing_journals_papers.json"
 with open(json_filename, "r", encoding="utf-8") as f:
     data = json.load(f)
 
@@ -84,11 +86,44 @@ for entry in data:
         doi_abstract_list.append((doi, abstract))
 
 
-# Regex pattern to extract triples
-pattern = r"\['(.*?)',\s*'(.*?)',\s*'(.*?)'\]"
+doi_abstract_list = doi_abstract_list[40:]
 
-# CSV file to save extracted triples
-output_csv = "triples_extracted_from_abstracts.csv"
+
+df = pd.read_csv("/home/asaha8/Adobe_phase_2/Summer_25/Ontology_Guided_prompting/mapped_marketing_relations_explained.csv")
+
+level_2_nodes = df["Level 2"].tolist()
+
+all_nodes = ["Marketing"]+ level_2_nodes
+
+unique_labels = list(set(all_nodes))
+
+print("Unique Labels:", unique_labels)
+prompt = f"""
+From the text below, extract high-quality, meaningful entities that match the following labels:
+
+{unique_labels}
+
+Instructions:
+- Use **only** the labels provided above. Do not create new labels.
+- An entity must be a specific, relevant phrase or term from the text — avoid generic words or repeated label names.
+- Include only labels where entities were found; skip labels with no relevant entities.
+- Extract entities **exactly as they appear** in the text.
+- Return the output as a JSON object where keys are labels and values are lists of entities.
+- Do not return explanations or empty labels — just the result.
+
+Return format:
+{{
+    "Label1": [...],
+    "Label2": [...],
+    ...
+}}
+"""
+
+instruction_value = prompt.strip()
+
+
+
+output_csv = "entities_extracted_from_abstracts_3.csv"
 file_exists = os.path.isfile(output_csv)
 
 with open(output_csv, mode='a', newline='', encoding='utf-8') as csv_file:
@@ -96,31 +131,36 @@ with open(output_csv, mode='a', newline='', encoding='utf-8') as csv_file:
 
     # Write header if file does not exist
     if not file_exists:
-        csv_writer.writerow(["head", "relation", "tail", "source_abstract","DOI"])
-        
+        csv_writer.writerow(["entities", "source_abstract","DOI"])
     for l in doi_abstract_list:
 
         doi, abstract = l
 
         prompt = textwrap.dedent(f"""
-            Given the following abstract, extract relational triplets in the format [Subject, Relation, Object].
+            {instruction_value}
 
-            Examples:
-            Text: The 17068.8 millimeter long ALCO RS-3 has a diesel-electric transmission.
-            Triplets: [['ALCO RS-3', 'powerType', 'Diesel-electric transmission'], ['ALCO RS-3', 'length', '17068.8 (millimetres)']]
-
-            Text: Alan Shepard was born on Nov 18, 1923 and selected by NASA in 1959. He was a member of the Apollo 14 crew.
-            Triplets: [['Alan Shepard', 'bornOn', 'Nov 18, 1923'], ['Alan Shepard', 'participatedIn', 'Apollo 14']]
-
-            Now, extract triplets from the following abstract:
+            Text:
+            \"\"\"        
             {abstract}
+            \"\"\"
         """)
 
         response = get_llama3_res(prompt)
+        print(response)
         if response:
-            matches = re.findall(pattern, response)
-            for match in matches:
-                csv_writer.writerow([match[0], match[1], match[2], abstract, doi])
-                csv_file.flush()  # Ensure progress is saved dynamically
+            try:
+                # Extract all JSON-like blocks from the response
+                matches = re.findall(r'\{[\s\S]*?\}', response)
 
-print(f"✅ Triples from the second abstract saved to {output_csv}")
+                for raw_json in reversed(matches):  # Try the last match first
+                    try:
+                        result = json.loads(raw_json)
+                        # If parsing succeeds, save it
+                        csv_writer.writerow([json.dumps(result), abstract, doi])
+                        csv_file.flush()
+                        break  # Stop after saving the first valid JSON block
+                    except json.JSONDecodeError:
+                        continue  # Try earlier matches if parsing fails
+
+            except Exception as e:
+                print("Error processing response:", e)
