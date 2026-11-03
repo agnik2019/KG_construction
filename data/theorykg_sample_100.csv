@@ -1,0 +1,101 @@
+graph,triple_id,paper_id,head,relation,tail,verdict
+theory_local_extract,TR_10.1002/mar.22073_0001,10.1002/mar.22073,pity,HasProperty,emotional response to frustration-framed messages,Incorrect
+theory_local_extract,TR_10.1002/mar.22073_0002,10.1002/mar.22073,admiration,HasProperty,emotional response to hope-framed messages,Incorrect
+theory_local_extract,TR_10.1002/mar.22073_0003,10.1002/mar.22073,message framing,Causes,activation of distinct social comparison emotions,Correct
+theory_local_extract,TR_10.1002/mar.22073_0004,10.1002/mar.22073,frustration-framed messages,LeadsTo,pity,Incorrect
+theory_local_extract,TR_10.1002/mar.22073_0005,10.1002/mar.22073,hope-framed messages,LeadsTo,admiration,Correct
+theory_local_extract,TR_10.1002/mar.22073_0006,10.1002/mar.22073,brand activism strategies,HasProperty,bold advocacy,Incorrect
+theory_local_extract,TR_10.1002/mar.22073_0007,10.1002/mar.22073,brand activism strategies,LeadsTo,enhanced brand equity,Incorrect
+theory_local_extract,TR_10.1002/mar.22073_0008,10.1002/mar.22073,brand activism strategies,HasContext,consistent action and transparency,Incorrect
+theory_local_extract,TR_10.1002/mar.22073_0009,10.1002/mar.22073,bold advocacy,Causes,audience polarization,Incorrect
+theory_local_extract,TR_10.1002/mar.22073_0010,10.1002/mar.22073,growth mindsets,DefinedAs,"the belief that personal attributes, including social–emotional skills, can be developed through effort and learning",Incorrect
+theory_local_extract,TR_10.1080/00913367.2015.1018459_0001,10.1080/00913367.2015.1018459,consumers with higher need for uniqueness,Desires,purchase intention for supply-based scarcity products,Correct
+theory_local_extract,TR_10.1080/00913367.2015.1018459_0002,10.1080/00913367.2015.1018459,supply scarcity appeals,LeadsTo,increased purchase intention for consumers with higher need for uniqueness,Correct
+theory_local_extract,TR_10.1080/00913367.2015.1018459_0003,10.1080/00913367.2015.1018459,consumers with lower need for uniqueness,Desires,decreased purchase intention for supply-based scarcity products,Correct
+theory_local_extract,TR_10.1080/00913367.2015.1018459_0004,10.1080/00913367.2015.1018459,supply scarcity appeals,LeadsTo,decreased purchase intention for consumers with lower need for uniqueness,Correct
+theory_local_extract,TR_10.1080/00913367.2015.1018459_0005,10.1080/00913367.2015.1018459,supply-based scarcity,Causes,higher perceived uniqueness,Correct
+theory_local_extract,TR_10.1080/00913367.2015.1018459_0006,10.1080/00913367.2015.1018459,scarcity appeal type,HasProperty,perceived uniqueness,Correct
+theory_local_extract,TR_10.1080/00913367.2015.1018459_0007,10.1080/00913367.2015.1018459,interaction between scarcity appeal type and need for uniqueness,Entails,perceived uniqueness,Correct
+theory_local_extract,TR_10.1002/mar.21212_0001,10.1002/mar.21212,eye-tracking technique,UsedFor,measuring consumer visual attention to family and non-family corporate websites,Correct
+theory_local_extract,TR_10.1002/mar.21212_0002,10.1002/mar.21212,eye-tracking technique,UsedFor,focusing on stimuli that communicate family identity,Incorrect
+theory_local_extract,TR_10.1002/mar.21212_0003,10.1002/mar.21212,consumer visual attention,HasContext,family and non-family corporate websites,Incorrect
+theory_local_extract,TR_10.1002/mar.21212_0004,10.1002/mar.21212,stimuli that communicate family identity,AssociatedWith,eye-tracking technique,Incorrect
+theory_local_extract,TR_10.1002/mar.21212_0005,10.1002/mar.21212,visual attention to family identity cues on a website,Causes,consumer recognition of family firm status,Correct
+theory_local_extract,TR_10.1002/mar.21212_0006,10.1002/mar.21212,consumer recognition of family firm status,LeadsTo,trust,Incorrect
+theory_local_extract,TR_10.1002/mar.21212_0007,10.1002/mar.21212,consumer recognition of family firm status,LeadsTo,positive brand attitude,Incorrect
+theory_local_extract,TR_10.1002/mar.21212_0008,10.1002/mar.21212,increased visual attention to family identity stimuli,LeadsTo,higher levels of trust in the firm,Correct
+theory_local_extract,TR_10.1002/mar.21212_0009,10.1002/mar.21212,increased visual attention to family identity stimuli,LeadsTo,a more positive attitude toward the brand,Correct
+theory_local_extract,TR_10.1002/mar.21212_0010,10.1002/mar.21212,higher levels of trust in the firm,IsA,key component in the pathway to purchase intention,Correct
+theory_local_extract,TR_10.1002/mar.21212_0011,10.1002/mar.21212,a more positive attitude toward the brand,IsA,key component in the pathway to purchase intention,Correct
+theory_local_extract,TR_10.1002/mar.21212_0012,10.1002/mar.21212,family firm identity communication,Causes,brand trust,Correct
+theory_local_extract,TR_10.1002/mar.21212_0013,10.1002/mar.21212,family firm identity communication,Causes,purchase intention,Incorrect
+theory_local_extract,TR_10.1002/mar.21212_0014,10.1002/mar.21212,experimental settings,HasContext,online exposure to corporate websites,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0001,10.1002/jcpy.1436,loss-framed messages,LeadsTo,greater mnemonic discrimination,Correct
+theory_local_extract,TR_10.1002/jcpy.1436_0002,10.1002/jcpy.1436,gain-framed messages,LeadsTo,less mnemonic discrimination,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0003,10.1002/jcpy.1436,loss framing,ImportantTo,memory-based processing of health information,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0004,10.1002/jcpy.1436,certain developmental contexts,HasContext,memory-based processing of health information,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0005,10.1002/jcpy.1436,loss-framed messaging about vaccination,Causes,stronger persuasion effect,Correct
+theory_local_extract,TR_10.1002/jcpy.1436_0006,10.1002/jcpy.1436,gain-framed messaging about vaccination,NotHasProperty,stronger persuasion effect,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0007,10.1002/jcpy.1436,loss framing,ImportantTo,influencing health behavior intentions,Correct
+theory_local_extract,TR_10.1002/jcpy.1436_0008,10.1002/jcpy.1436,health behavior intentions,HasContext,some cultural and demographic contexts,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0009,10.1002/jcpy.1436,loss-framed messaging about vaccination,HasProperty,stronger persuasion effect,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0010,10.1002/jcpy.1436,framing effects in health communication,Causes,systematic preference reversals,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0011,10.1002/jcpy.1436,message structure,LeadsTo,consumer decisions,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0012,10.1002/jcpy.1436,description invariance,DistinctFrom,framing effects in health communication,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0013,10.1002/jcpy.1436,effectiveness of message framing in health communication,HasContext,population,Correct
+theory_local_extract,TR_10.1002/jcpy.1436_0014,10.1002/jcpy.1436,effectiveness of message framing in health communication,HasContext,cultural background,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0015,10.1002/jcpy.1436,effectiveness of message framing in health communication,HasContext,specific health behavior being targeted,Incorrect
+theory_local_extract,TR_10.1002/jcpy.1436_0016,10.1002/jcpy.1436,vaccination,SimilarTo,healthy eating,Incorrect
+theory_local_extract,TR_10.1002/mar.21313_0001,10.1002/mar.21313,persuasion knowledge,HasProperty,understanding of deceptive (negative) and trusted (positive) persuasion tactics,Incorrect
+theory_local_extract,TR_10.1002/mar.21313_0002,10.1002/mar.21313,accessing persuasion knowledge,LeadsTo,skepticism,Incorrect
+theory_local_extract,TR_10.1002/mar.21313_0003,10.1002/mar.21313,consumers' understanding of persuasion,SimilarTo,monolithic understanding,Incorrect
+theory_local_extract,TR_10.1002/mar.21313_0004,10.1002/mar.21313,consumers' understanding of persuasion,HasProperty,skeptical elements,Incorrect
+theory_local_extract,TR_10.1002/mar.21313_0005,10.1002/mar.21313,consumers' understanding of persuasion,HasProperty,trusting elements,Incorrect
+theory_local_extract,TR_10.1002/mar.21313_0006,10.1002/mar.21313,skepticism toward advertisements,DistinctFrom,impulsive purchases,Incorrect
+theory_local_extract,TR_10.1002/mar.21313_0007,10.1002/mar.21313,skepticism toward advertisements,NotHasProperty,inhibits persuasive influence,Incorrect
+theory_local_extract,TR_10.1002/mar.21313_0008,10.1002/mar.21313,persuasive influence,Causes,impulsive purchases,Correct
+theory_local_extract,TR_10.1002/mar.21313_0009,10.1002/mar.21313,Persuasion Knowledge Paradox,DefinedAs,"a phenomenon in which consumers express skepticism toward advertisements yet still engage in impulsive purchases, suggesting that skepticism does not fully inhibit persuasive influence",Correct
+theory_local_extract,TR_10.1002/mar.21205_0001,10.1002/mar.21205,brand association processing,HasProperty,automatic,Incorrect
+theory_local_extract,TR_10.1002/mar.21205_0002,10.1002/mar.21205,brand association processing,LeadsTo,transfer or blocking,Incorrect
+theory_local_extract,TR_10.1002/mar.21205_0003,10.1002/mar.21205,high similarity between parent brand and extension,Causes,higher perception of fit,Correct
+theory_local_extract,TR_10.1002/mar.21994_0001,10.1002/mar.21994,narrative transportation theory,IsA,theory,Correct
+theory_local_extract,TR_10.1002/mar.21994_0002,10.1002/mar.21994,emotional engagement in hospitality marketing storytelling,LeadsTo,immersive experience,Incorrect
+theory_local_extract,TR_10.1002/mar.21994_0003,10.1002/mar.21994,emotional engagement in hospitality marketing storytelling,Causes,emotional resonance,Correct
+theory_local_extract,TR_10.1002/mar.21994_0004,10.1002/mar.21994,emotional engagement in hospitality marketing storytelling,Causes,imaginative involvement,Incorrect
+theory_local_extract,TR_10.1002/mar.21994_0005,10.1002/mar.21994,immersive experiences in hospitality marketing,Causes,sensory arousal,Incorrect
+theory_local_extract,TR_10.1002/mar.21994_0006,10.1002/mar.21994,immersive experiences in hospitality marketing,Causes,emotional resonance,Correct
+theory_local_extract,TR_10.1002/mar.21994_0007,10.1002/mar.21994,immersive experiences in hospitality marketing,Causes,imaginative involvement,Correct
+theory_local_extract,TR_10.1002/mar.21994_0008,10.1002/mar.21994,service design,HasProperty,dynamic alignment,Incorrect
+theory_local_extract,TR_10.1002/mar.21994_0009,10.1002/mar.21994,psychological engagement,HasProperty,dynamic alignment,Incorrect
+theory_local_extract,TR_10.1509/jm.13.0479_0001,10.1509/jm.13.0479,long-term orientation,PartOf,cultural dimensions,Correct
+theory_local_extract,TR_10.1509/jm.13.0479_0002,10.1509/jm.13.0479,uncertainty avoidance,PartOf,cultural dimensions,Correct
+theory_local_extract,TR_10.1509/jm.13.0479_0003,10.1509/jm.13.0479,masculinity,PartOf,cultural dimensions,Correct
+theory_local_extract,TR_10.1509/jm.13.0479_0004,10.1509/jm.13.0479,long-term orientation,HasProperty,cultural dimension,Incorrect
+theory_local_extract,TR_10.1509/jm.13.0479_0005,10.1509/jm.13.0479,uncertainty avoidance,HasProperty,cultural dimension,Incorrect
+theory_local_extract,TR_10.1509/jm.13.0479_0006,10.1509/jm.13.0479,masculinity,HasProperty,cultural dimension,Incorrect
+theory_local_extract,TR_10.1509/jm.13.0479_0007,10.1509/jm.13.0479,cultural dimensions,InstanceOf,framework for measuring national culture,Correct
+theory_local_extract,TR_10.1509/jm.13.0479_0008,10.1509/jm.13.0479,framework for measuring national culture,DefinedAs,"a broader framework that includes cultural dimensions such as long-term orientation, uncertainty avoidance, and masculinity",Correct
+theory_local_extract,TR_10.1509/jm.13.0479_0009,10.1509/jm.13.0479,Geert Hofstede,CreatedBy,framework for measuring national culture,Correct
+theory_local_extract,TR_10.1509/jm.13.0479_0010,10.1509/jm.13.0479,cultural dimensions,HasContext,national culture,Incorrect
+theory_local_extract,TR_10.1002/mar.21338_0001,10.1002/mar.21338,interactive background music,UsedFor,multisensory integration in e-commerce,Incorrect
+theory_local_extract,TR_10.1002/mar.21940_0001,10.1002/mar.21940,brand engagement,Causes,customer purchase intentions,Incorrect
+theory_local_extract,TR_10.1002/mar.21940_0002,10.1002/mar.21940,forming emotional or rational attachments between consumers and brands,HasProperty,positive influence on customer purchase intentions,Correct
+theory_local_extract,TR_10.1002/mar.21940_0003,10.1002/mar.21940,customer purchase intentions,Desires,purchase of brand products,Incorrect
+theory_local_extract,TR_10.1016/j.intmar.2015.09.004_0001,10.1016/j.intmar.2015.09.004,prevention-focused shoppers,HasContext,regulatory fit,Incorrect
+theory_local_extract,TR_10.1016/j.intmar.2015.09.004_0002,10.1016/j.intmar.2015.09.004,prevention-focused shoppers,Desires,utilitarian shopping experiences,Incorrect
+theory_local_extract,TR_10.1016/j.intmar.2015.09.004_0003,10.1016/j.intmar.2015.09.004,regulatory fit,LeadsTo,favorable attitudes,Correct
+theory_local_extract,TR_10.1016/j.intmar.2015.09.004_0004,10.1016/j.intmar.2015.09.004,regulatory fit,LeadsTo,purchase intention,Correct
+theory_local_extract,TR_10.1016/j.intmar.2015.09.004_0005,10.1016/j.intmar.2015.09.004,engagement,Causes,regulatory fit,Incorrect
+theory_local_extract,TR_10.1016/j.intmar.2015.09.004_0006,10.1016/j.intmar.2015.09.004,regulatory fit,HasPrerequisite,engagement,Incorrect
+theory_local_extract,TR_10.1016/j.intmar.2015.09.004_0007,10.1016/j.intmar.2015.09.004,regulatory fit,DefinedAs,a match between a shopper's promotion or prevention regulatory orientation and a hedonic or utilitarian shopping experience,Correct
+theory_local_extract,TR_10.1016/j.intmar.2015.09.004_0008,10.1016/j.intmar.2015.09.004,regulatory fit,Causes,enhanced feeling of 'rightness' in decision-making,Correct
+theory_local_extract,TR_10.1016/j.intmar.2015.09.004_0009,10.1016/j.intmar.2015.09.004,enhanced feeling of 'rightness' in decision-making,LeadsTo,future choices,Incorrect
+theory_local_extract,TR_10.1007/s11747-024-01036-7_0001,10.1007/s11747-024-01036-7,psychological ownership,DefinedAs,"a sense of possessing a desirable object, such as a product, idea, or organization, independently of legal ownership",Correct
+theory_local_extract,TR_10.1007/s11747-024-01036-7_0002,10.1007/s11747-024-01036-7,psychological ownership,HasProperty,independence from legal ownership,Incorrect
+theory_local_extract,TR_10.1007/s11747-024-01036-7_0003,10.1007/s11747-024-01036-7,customer involvement in sustainability activities,LeadsTo,increased real customer purchase decisions involving sustainable products,Correct
+theory_local_extract,TR_10.1016/j.jcps.2015.01.004_0001,10.1016/j.jcps.2015.01.004,regulatory focus theory,DefinedAs,a theory that posits individuals have two distinct self-regulatory orientations—promotion and prevention—that influence their motivation and perception in decision-making processes,Incorrect
+theory_local_extract,TR_10.1016/j.jcps.2015.01.004_0002,10.1016/j.jcps.2015.01.004,promotion,IsA,self-regulatory orientation,Incorrect
+theory_local_extract,TR_10.1016/j.jcps.2015.01.004_0003,10.1016/j.jcps.2015.01.004,prevention,IsA,self-regulatory orientation,Correct
+theory_local_extract,TR_10.1016/j.jcps.2015.01.004_0004,10.1016/j.jcps.2015.01.004,regulatory focus theory,HasProperty,influences motivation and perception in decision-making processes,Correct
+theory_local_extract,TR_10.1080/00913367.2015.1093438_0001,10.1080/00913367.2015.1093438,influence of presumed influence theoretical framework,DefinedAs,"theoretical framework that posits individuals form biased perceptions of media influence and adjust their behavior based on these perceptions, offering a broader and less restrictive alternative to first-person effects (FPEs)",Incorrect
+theory_local_extract,TR_10.1080/00913367.2015.1093438_0002,10.1080/00913367.2015.1093438,individuals,HasProperty,biased perceptions of media influence,Incorrect
